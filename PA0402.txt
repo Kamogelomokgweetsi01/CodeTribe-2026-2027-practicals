@@ -4,3 +4,12 @@ Algorithm steps for a calculator
 2. Choose the arithmetic operator you want to use
 3. Input the second number
 4. Output the result
+
+Sorting numbers
+
+list = [20, 0, 12, 6, 90, 23]
+
+1. Look at the first two numbers
+2. Switch them if the first number is bigger than the second
+3. Move from one position to the right
+4. Repeat the process for all the other numbers
