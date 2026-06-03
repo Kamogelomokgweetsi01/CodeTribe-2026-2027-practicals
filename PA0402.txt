@@ -1,0 +1,6 @@
+Algorithm steps for a calculator
+
+1. Input the first number
+2. Choose the arithmetic operator you want to use
+3. Input the second number
+4. Output the result
