@@ -1,0 +1,1 @@
+An interpreter is a program that directly reads, translates, and executes human-readable source code line by line into machine code.
