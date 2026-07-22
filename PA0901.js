@@ -14,6 +14,6 @@ if (mark > 0 && mark <= 29){
     console.log("Level 5");
 } else if (mark > 70 && mark <= 79) {
     console.log("Level 6");
-} else if (mark > 80 && mark <= 100) {
+} else {
     console.log("Level 7");
 }

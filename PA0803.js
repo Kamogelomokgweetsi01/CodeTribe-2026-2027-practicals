@@ -5,4 +5,4 @@ function deposit(amount) {
     return balance;
 }
 
-console.log(deposit(500));
+console.log(deposit(1500));
